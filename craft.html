@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Craft - RSK Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="craft.css" />
+    <script src="craft.js" defer></script>
+  </head>
+  <body class="page-cream">
+    <header>
+      <nav class="nav" aria-label="Navigasi utama">
+        <a class="logo" href="/index.html">RSK <b>✦</b></a>
+        <ul class="nav-links">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/index.html#about">About</a></li>
+          <li><a href="/index.html#gallery">Gallery</a></li>
+          <li><a href="/craft.html" class="active" aria-current="page">Learning &amp; Craft</a></li>
+          <li><a href="/prestation.html">Achievement</a></li>
+          <li><a href="#github">GitHub</a></li>
+          <li><a href="/index.html#contact">Contact</a></li>
+        </ul>
+        <a class="pill-links" href="#links">Links ↗</a>
+        <div class="toggle" role="group" aria-label="Tema">
+          <button type="button">Dark</button>
+          <button type="button" class="on">Pop!</button>
+        </div>
+        <div class="socials">
+          <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+          <a href="#" aria-label="Instagram"><i class='bx bxl-instagram-alt'></i></a>
+          <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="craft-hero">
+        <div class="bg-word" aria-hidden="true">
+          <div class="bg-track">
+            <div class="bg-group"><span>CRAFT</span><span>CRAFT</span></div>
+            <div class="bg-group"><span>CRAFT</span><span>CRAFT</span></div>
+          </div>
+        </div>
+
+        <h1 class="ch-title" aria-label="Things we made">
+          <span class="a">Things</span>
+          <span class="b">we made</span>
+          <span class="ch-spark" aria-hidden="true">✨</span>
+        </h1>
+
+        <span class="sticker ch-s1">Web</span>
+        <span class="sticker ch-s2">UI/UX</span>
+        <span class="sticker ch-s3">IoT</span>
+
+        <p class="ch-sub">
+          Projects from our classes and late-night sessions. Pick a category to
+          see what we built.
+        </p>
+
+        <div class="ch-filter" role="group" aria-label="Filter karya">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" data-filter="uiux" aria-pressed="false">UI/UX</button>
+          <button type="button" data-filter="iot" aria-pressed="false">IoT</button>
+        </div>
+      </section>
+
+      <div class="strip" aria-hidden="true">
+        <div class="strip-track">
+          <div class="strip-group">
+            <span>Website Developer</span><i></i><span>Figma &amp; UI/UX</span><i></i><span>Smart Engineer</span><i></i><span>IoT</span><i></i>
+            <span>Website Developer</span><i></i><span>Figma &amp; UI/UX</span><i></i><span>Smart Engineer</span><i></i><span>IoT</span><i></i>
+          </div>
+          <div class="strip-group">
+            <span>Website Developer</span><i></i><span>Figma &amp; UI/UX</span><i></i><span>Smart Engineer</span><i></i><span>IoT</span><i></i>
+            <span>Website Developer</span><i></i><span>Figma &amp; UI/UX</span><i></i><span>Smart Engineer</span><i></i><span>IoT</span><i></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- KARYA -->
+      <section class="section works-sec" id="works">
+        <div class="works" data-filter="all">
+          <a class="work featured" data-cat="web" href="#" style="--tone:var(--yellow); --rot:-1.5deg">
+            <span class="work-no">01</span>
+            <img src="img/karya1.png" alt="Karya 1: Portfolio Website" loading="lazy" />
+            <div class="work-body">
+              <h3>RSK's Portfolio Website</h3>
+              <p>The site you are on right now. HTML, CSS, and JavaScript, built with a pop look.</p>
+              <span class="work-chips"><span>HTML</span><span>CSS</span><span>JS</span></span>
+            </div>
+            <span class="card-go" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="work" data-cat="iot" href="#" style="--tone:var(--mint); --rot:2deg">
+            <span class="work-no">02</span>
+            <img src="img/karya2.png" alt="Karya 2: Smart Plant Monitor" loading="lazy" />
+            <div class="work-body">
+              <h3>Smart Plant Monitor</h3>
+              <p>Soil sensor that sends moisture data to a dashboard.</p>
+              <span class="work-chips"><span>ESP32</span><span>Arduino IDE</span><span>Soil Sensor</span></span>
+            </div>
+            <span class="card-go" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="work" data-cat="uiux" href="#" style="--tone:var(--rose); --rot:-2.5deg">
+            <span class="work-no">03</span>
+            <img src="img/karya3.png" alt="Karya 3: Mobile App UI" loading="lazy" />
+            <div class="work-body">
+              <h3>Mobile App UI</h3>
+              <p>Screens and a clickable prototype designed in Figma.</p>
+              <span class="work-chips"><span>Figma</span><span>Prototype</span></span>
+            </div>
+            <span class="card-go" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="work" data-cat="iot" href="#" style="--tone:var(--rose); --rot:1.5deg">
+            <span class="work-no">04</span>
+            <img src="img/karya4.png" alt="Karya 4: Car with remote control and line follower" loading="lazy" />
+            <div class="work-body">
+              <h3>Car with remote control and line follower</h3>
+              <p>A car that following line with optical line sensor and u can also control the car with remote.</p>
+              <span class="work-chips"><span>ESP32</span><span>Arduino IDE</span><span>Opitical Line Sensor</span></span>
+            </div>
+            <span class="card-go" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="work" data-cat="uiux" href="#" style="--tone:var(--yellow); --rot:-2deg">
+            <span class="work-no">05</span>
+            <img src="img/karya5.png" alt="Karya 5: Portofolio Website" loading="lazy" />
+            <div class="work-body">
+              <h3>Portofolio Website</h3>
+              <p>A fresh layout and unique design.</p>
+              <span class="work-chips"><span>Figma</span><span>UI</span></span>
+            </div>
+            <span class="card-go" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="work" data-cat="web" href="#" style="--tone:var(--mint); --rot:2.5deg">
+            <span class="work-no">06</span>
+            <img src="img/karya6.png" alt="Karya 6: Soil Temperature and Moisture Dashboard" loading="lazy" />
+            <div class="work-body">
+              <h3>Soil Temperature and Moisture Dashboard</h3>
+              <p>Live soil temperature and moisture data shown with charts and clean cards.</p>
+              <span class="work-chips"><span>HTML</span><span>CSS</span><span>JS</span><span>API</span></span>
+            </div>
+            <span class="card-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <p class="works-empty" hidden>No projects in this category yet.</p>
+
+        <a class="craft-banner back-banner" href="/index.html#gallery">
+          <div class="cb-text">
+            <p class="cb-eyebrow">The people behind it</p>
+            <h2>Meet the team<br />in our gallery.</h2>
+            <span class="cb-btn">Open gallery <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </section>
+    </main>
+  </body>
+</html>
